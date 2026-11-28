@@ -1,0 +1,12 @@
+{
+	"object": {
+		"angle": 60,
+		"velocity": 100,
+		"mass": 1
+	},
+
+	"simulation": {
+		"t": 10,
+		"dt": 0.01
+	}
+}

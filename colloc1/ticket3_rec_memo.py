@@ -1,0 +1,12 @@
+def fib_memo(n, memory = {}):
+    if n == 1:
+        return 1
+    if n == 2:
+        return 1
+    
+    if n not in memory:
+        memory[n] = fib_memo(n - 1) + fib_memo(n - 2)
+    return memory[n]
+
+print(fib_memo(100))
+    

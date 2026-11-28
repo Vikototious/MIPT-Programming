@@ -2,7 +2,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import pandas as pd
 
-data = pd.read_csv('sem3/iris_data.csv')
+data = pd.read_csv('homework/homework1/iris_data.csv')
 
 fig, axes = plt.subplots(2, 3, figsize=(16, 9))
 axes = axes.flatten() 
@@ -26,7 +26,7 @@ for i, (x_col, y_col) in enumerate(combinations):
     
     print(f"График {i+1}: {y_col} от {x_col}")
     
-    # 1. Общая прямая МНК по всем видам вместе
+    # Общая прямая МНК по всем видам вместе
     coef_all = np.polyfit(data[x_col], data[y_col], 1)
     print(f"  [Все виды вместе]  k = {coef_all[0]:.4f}, b = {coef_all[1]:.4f}")
     
@@ -41,7 +41,8 @@ for i, (x_col, y_col) in enumerate(combinations):
         p = np.poly1d(coef)
         x_sorted = np.sort(x_val)
         
-        ax.plot(x_sorted, p(x_sorted), color=colors[sp], linestyle='--')
+        if not (sp == 'Iris-setosa' and (i in [1, 2, 3, 4])):
+            ax.plot(x_sorted, p(x_sorted), color=colors[sp], linestyle='--')
         print(f"  [{sp:15s}] k = {coef[0]:.4f}, b = {coef[1]:.4f}")
     
     ax.set_title(f"{y_col} vs {x_col}")
@@ -53,6 +54,6 @@ for i, (x_col, y_col) in enumerate(combinations):
 
 plt.tight_layout()
 
-plt.savefig('sem3/task1/myplot.pdf', bbox_inches='tight')
+plt.savefig('homework/homework1/task1/myplot.pdf', bbox_inches='tight')
 
 plt.show()  
