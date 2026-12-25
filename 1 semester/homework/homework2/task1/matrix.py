@@ -176,6 +176,7 @@ class Matrix:
             
         return '\n'.join(rows)
         
+        
 '''    
 def mat_pow(M, n):
     result = [[1, 0], [0, 1]]
@@ -220,16 +221,21 @@ matrix2 = [
 ]
 
 
-A = Matrix([[1, 2], [3, 4]])
-#B = Matrix([[7, 8, 9], [10, 11, 12]])
+F = Matrix(1, 3)
+
+
+#A = Matrix([[1, 2], [3, 4]])
+B = Matrix([[7, 8], [10, 11]])
+print(B)
+
 #C = Matrix(matrix1)
-D = Matrix(1, 5)
-E = Matrix(0, 5, 10)
-print(D)
-print(E)
+#D = Matrix(1, 5)
+#E = Matrix(0, 5, 10)
+
+#print(B)
 #print(C.det())
 
-print(A ** 2)
+#print(A ** 2)
 #print(A[1, 2])
 #A[1, 2] = 100
 #print(A)

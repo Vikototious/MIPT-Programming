@@ -23,7 +23,7 @@ class Oscillator:
     def _energy(self):
         return 0.5 * self.m * self.vx ** 2 + 0.5 * self.k * self.x ** 2
         
-    def step(self, dt):
+    def step(self, dt):  # лучше по верле
         self.x = self.x + self.vx * dt + 0.5 * self.ax * dt ** 2
         v_pred = self.vx + self.ax * dt
         new_ax = self._acceleration(self.x, v_pred)

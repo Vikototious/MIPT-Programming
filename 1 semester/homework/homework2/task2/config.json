@@ -1,8 +1,8 @@
 {
 	"object": {
-		"mass": 1,
+		"mass": 5,
         "x": 1,
-        "speed_x": 0,
+        "speed_x": 10,
         "k": 40,
         "delta": 0.3
 
@@ -10,6 +10,7 @@
 
 	"simulation": {
 		"t": 10,
-		"dt": 0.01
+		"dt": 0.01,
+        "speed-multiplier": 5
 	}
 }
