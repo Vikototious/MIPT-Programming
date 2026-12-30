@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Generated simulation outputs (remove if you want to keep plots in Git)
+orbits.pdf
+solar_system.pdf
+*.gif
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.swp
+
+# OS junk files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment variables / secrets
+.env
